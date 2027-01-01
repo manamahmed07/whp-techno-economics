@@ -1,0 +1,26 @@
+{
+  "description": "REAL-DATA CASE for reproducing the low end of the ORC column of Table 1 in the EPA fact sheet (installed cost $1,900/kW, O&M $0.009/kWh) with EPA's stated financing assumptions.",
+  "_data_files": "Values are transcribed in data/*.csv; full citations in data/SOURCES.md. Retrieved 2026-12-31.",
+  "_sources": {
+    "installed_cost_per_kw": "U.S. EPA CHP Partnership, 'Waste Heat to Power Systems', last updated April 2022, Table 1 p. 5, ORC installed cost, low end $1,900/kW (same value as U.S. DOE, CHP Technology Fact Sheet Series, 'Waste Heat to Power', DOE/EE-2347, April 2021, Table 4, ORC, >20 MW)",
+    "variable_om_per_mwh": "U.S. EPA CHP Partnership, 'Waste Heat to Power Systems', last updated April 2022, Table 1 p. 5, ORC O&M cost, low end $0.009/kWh = $9/MWh (same value as U.S. DOE, CHP Technology Fact Sheet Series, 'Waste Heat to Power', DOE/EE-2347, April 2021, Table 4, ORC, >20 MW)",
+    "electricity_price_per_mwh": "U.S. EIA, Electric Power Annual (data for 2025, released 21 Oct 2026), Table 2.10, industrial sector, U.S. Total, 2025: 8.51 cents/kWh = $85.1/MWh (does not affect the levelised cost)",
+    "operating_hours": "U.S. EPA CHP Partnership, 'Waste Heat to Power Systems', last updated April 2022, Economics section p. 6: '7,500 annual operating hours'",
+    "project_life_years": "U.S. EPA CHP Partnership, 'Waste Heat to Power Systems', last updated April 2022, Economics section p. 6: capital costs 'amortized over a 10-year period'. Used here as the appraisal horizon; the source does not state an equipment life.",
+    "discount_rate": "U.S. EPA CHP Partnership, 'Waste Heat to Power Systems', last updated April 2022, Economics section p. 6 and footnote 10: 'cost of capital of 15 percent'"
+  },
+  "_assumptions": {
+    "net_capacity_kw": "ASSUMPTION: 25,000 kW, inside the >20 MW class in which DOE Table 4 lists this cost pair. The levelised cost does not depend on it.",
+    "_all_other_inputs": "Every input not listed under 'project' is left at the model's neutral default: no fixed O&M (the sources give O&M per kWh only), no degradation, one construction year with capital paid at t = 0, no price or O&M escalation, zero inflation, zero income tax, no incentive, no debt, no salvage value, no carbon price. None of these neutral values comes from a source; they make the case a pre-tax, constant-money screening calculation on the same basis as the EPA fact sheet's 'first-cut estimate'."
+  },
+  "project": {
+    "name": "EPA 2022 Table 1, ORC, low end of published cost range",
+    "net_capacity_kw": 25000.0,
+    "installed_cost_per_kw": 1900.0,
+    "variable_om_per_mwh": 9.0,
+    "operating_hours": 7500.0,
+    "project_life_years": 10,
+    "discount_rate": 0.15,
+    "electricity_price_per_mwh": 85.1
+  }
+}

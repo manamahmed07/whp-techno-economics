@@ -1,0 +1,11 @@
+edition,column,item,unit,low,high
+2022-04,ORC,installed_cost,USD/kW,1900,4500
+2022-04,SRC,installed_cost,USD/kW,1200,3000
+2022-04,ORC,amortized_capital,USD/kWh,0.055,0.125
+2022-04,ORC,om_cost,USD/kWh,0.009,0.018
+2022-04,SRC,om_cost,USD/kWh,0.005,0.013
+2022-04,ORC,total_power_cost,USD/kWh,0.060,0.125
+2012-05,all,installed_cost,USD/kW,2000,4000
+2012-05,all,amortized_capital,USD/kWh,0.055,0.125
+2012-05,all,om_cost,USD/kWh,0.005,0.020
+2012-05,all,total_power_cost,USD/kWh,0.060,0.125

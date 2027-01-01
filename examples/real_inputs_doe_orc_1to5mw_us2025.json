@@ -1,0 +1,26 @@
+{
+  "description": "REAL-DATA CASE. Organic Rankine cycle in the 1-5 MW size class, published U.S. DOE (2021) cost figures, EPA (2022) financing assumptions, and the EIA U.S. average industrial retail electricity price for 2025. Cost figures and the price are from different years and were not adjusted for inflation. This is a generic screening case, not an appraisal of any actual site.",
+  "_data_files": "Values are transcribed in data/*.csv; full citations in data/SOURCES.md. Retrieved 2026-12-31.",
+  "_sources": {
+    "installed_cost_per_kw": "U.S. DOE, CHP Technology Fact Sheet Series, 'Waste Heat to Power', DOE/EE-2347, April 2021, Table 4, ORC, 1-5 MW: installed capital cost $3,000/kW",
+    "variable_om_per_mwh": "U.S. DOE, CHP Technology Fact Sheet Series, 'Waste Heat to Power', DOE/EE-2347, April 2021, Table 4, ORC, 1-5 MW: O&M cost $0.012/kWh = $12/MWh",
+    "electricity_price_per_mwh": "U.S. EIA, Electric Power Annual (data for 2025, released 21 Oct 2026), Table 2.10, industrial sector, U.S. Total, 2025: 8.51 cents/kWh = $85.1/MWh",
+    "operating_hours": "U.S. EPA CHP Partnership, 'Waste Heat to Power Systems', last updated April 2022, Economics section p. 6: '7,500 annual operating hours'",
+    "project_life_years": "U.S. EPA CHP Partnership, 'Waste Heat to Power Systems', last updated April 2022, Economics section p. 6: capital costs 'amortized over a 10-year period'. Used here as the appraisal horizon; the source does not state an equipment life.",
+    "discount_rate": "U.S. EPA CHP Partnership, 'Waste Heat to Power Systems', last updated April 2022, Economics section p. 6 and footnote 10: 'cost of capital of 15 percent'"
+  },
+  "_assumptions": {
+    "net_capacity_kw": "ASSUMPTION: 2,000 kW chosen inside the 1-5 MW size class. Per-kW and per-MWh results (LCOE, IRR, payback, break-even values) do not depend on it; NPV scales linearly with it.",
+    "_all_other_inputs": "Every input not listed under 'project' is left at the model's neutral default: no fixed O&M (the sources give O&M per kWh only), no degradation, one construction year with capital paid at t = 0, no price or O&M escalation, zero inflation, zero income tax, no incentive, no debt, no salvage value, no carbon price. None of these neutral values comes from a source; they make the case a pre-tax, constant-money screening calculation on the same basis as the EPA fact sheet's 'first-cut estimate'."
+  },
+  "project": {
+    "name": "ORC 1-5 MW class, DOE 2021 costs, EIA 2025 U.S. industrial price",
+    "net_capacity_kw": 2000.0,
+    "installed_cost_per_kw": 3000.0,
+    "variable_om_per_mwh": 12.0,
+    "operating_hours": 7500.0,
+    "project_life_years": 10,
+    "discount_rate": 0.15,
+    "electricity_price_per_mwh": 85.1
+  }
+}

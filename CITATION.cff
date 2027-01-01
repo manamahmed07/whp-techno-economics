@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "whp-techno-economics: investment appraisal for waste-heat-to-power projects"
+type: software
+authors:
+  - family-names: Ahmed
+    given-names: Manam
+version: 0.1.0
+date-released: "2026-12-31"
+license: MIT
+abstract: >-
+  Python package that turns the net electric output and operating hours of a
+  waste-heat-to-power project (organic Rankine cycle, Kalina cycle or steam
+  bottoming plant) and user-supplied cost, price, tax and financing inputs
+  into an annual cash-flow table, net present value, internal rate of return,
+  payback and levelised cost of electricity, with one-at-a-time sensitivity,
+  break-even and seeded Monte Carlo analysis.
+keywords:
+  - waste heat to power
+  - organic Rankine cycle
+  - techno-economic analysis
+  - levelised cost of electricity
+  - net present value
+  - Monte Carlo
